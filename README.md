@@ -2,7 +2,7 @@
 <h3 align="center">Front-End Developer | Learning & Building the Web 🌐</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Front-End+Developer;HTML+%26+CSS+Enthusiast;Learning+Java;Always+Building+Something+New" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Front-End+Developer;HTML+%26+CSS+Enthusiast;Learning+python;Always+Building+Something+New" alt="Typing SVG" />
 </p>
 
 <!-- Replace YOUR-GITHUB-USERNAME with your actual GitHub username -->
@@ -15,9 +15,9 @@
 ## 👨‍💻 About Me
 
 - 🎨 I'm a **Front-End Developer** who loves building clean, responsive web pages
-- 🌱 Currently learning **Java** and improving my web development skills
+- 🌱 Currently learning **python** and improving my web development skills
 - 🚀 Working on personal projects to sharpen my skills
-- 💬 Ask me about **HTML, CSS, and Java**
+- 💬 Ask me about **HTML, CSS, and python**
 - 📫 Reach me at: **manojkumar99499@gmail.com**
 
 ---
@@ -27,7 +27,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/python-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
